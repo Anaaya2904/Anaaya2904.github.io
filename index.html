@@ -177,6 +177,32 @@
             margin-bottom: 0;
         }
 
+        /* Newspaper Clipping Feature Layout */
+        .article-feature {
+            display: flex;
+            gap: 25px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .article-feature-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .article-feature-img {
+            max-width: 280px;
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .article-feature-img:hover {
+            transform: scale(1.02);
+            border-color: var(--nebula-blue);
+        }
+
         footer { text-align: center; font-size: 0.9rem; color: #8b949e; margin-top: 100px; }
     </style>
 </head>
@@ -280,7 +306,57 @@
 
     <section class="section" id="articles">
         <h2>Published Articles</h2>
+
+        <!-- New Print Publication: The Oracle -->
+        <article class="blog-card">
+            <div class="blog-header">
+                <span class="blog-date">The Oracle (MVHS Print Edition)</span>
+                <span class="blog-tag">Guest Op-Ed & STEM Outreach</span>
+            </div>
+            <div class="article-feature">
+                <div class="article-feature-text">
+                    <h3 class="blog-title" style="font-size: 1.4rem;">Make STEM More Than Grades</h3>
+                    <div class="blog-content">
+                        <p>Published in Mountain View High School's newspaper, <em>The Oracle</em>, this guest column challenges campus GPA obsession and explores how hands-on clubs—like building telescopes from scratch and connecting sports mechanics to physics—make STEM welcoming and accessible for everyone.</p>
+                    </div>
+                </div>
+                <a href="Oracle.jpg" target="_blank" title="Click to view full newspaper clipping">
+                    <img src="Oracle.jpg" alt="Make STEM more than grades - The Oracle Newspaper Article" class="article-feature-img">
+                </a>
+            </div>
+        </article>
+
+        <!-- New Medium Article 1 -->
+        <article class="blog-card">
+            <div class="blog-header">
+                <span class="blog-date">Medium Publication</span>
+                <span class="blog-tag">Exoplanets & Orbital Mechanics</span>
+            </div>
+            <h3 class="blog-title" style="font-size: 1.4rem;">When a Planet Acts Like a Moon</h3>
+            <div class="blog-content">
+                <p>A deep dive into unusual planetary dynamics and orbital resonances—exploring the fascinating physics behind worlds that blur the traditional boundaries between planets and moons.</p>
+                <div class="link-group">
+                    <a href="https://medium.com/@anaayamashru/when-a-planet-acts-like-a-moon-8c37211e3de4" class="btn" target="_blank">Read Article on Medium</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- New Medium Article 2 -->
+        <article class="blog-card">
+            <div class="blog-header">
+                <span class="blog-date">Medium Publication</span>
+                <span class="blog-tag">STEM Education & Physics</span>
+            </div>
+            <h3 class="blog-title" style="font-size: 1.4rem;">The Summer Physics Stopped Feeling Intimidating</h3>
+            <div class="blog-content">
+                <p>Reflecting on how immersive summer research, collaborative problem-solving, and supportive mentorship transformed complex physics and coding from an intimidating hurdle into an empowering creative tool.</p>
+                <div class="link-group">
+                    <a href="https://medium.com/@anaayamashru/the-summer-physics-stopped-feeling-intimidating-d0a6d995f136" class="btn" target="_blank">Read Article on Medium</a>
+                </div>
+            </div>
+        </article>
         
+        <!-- Existing Medium Article -->
         <article class="blog-card">
             <div class="blog-header">
                 <span class="blog-date">Medium Publication</span>
